@@ -1,0 +1,7 @@
+.git/
+.gitignore
+.megamemory/
+.venv/
+*.md
+LICENSE
+Justfile
